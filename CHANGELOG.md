@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased
+
+- 修复工具结果里的图片到不了模型的问题：Chat Completions 的 `role: "tool"` 行只带文本，
+  现在把工具结果里的 `image_url` 部分挪到紧跟整组工具结果之后的一条 `user` 消息里
+  （与 Coo Chat 路径的 `imagesAfterResults` 一致）。工具结果原有文字保留，纯图片结果以
+  `[image]` 占位。此前图片留在 tool 行里会被上游代理（Our Free Model）整行当 JSON 文本处理而丢掉。
+
 ## 0.2.0
 
 - 扩展显示名改为「横杠消失」（中文）/ “Dash Gone”（英文）；内部 provider id 仍是 `chat-plain`，
