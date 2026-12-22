@@ -1,0 +1,51 @@
+{
+  "name": "cortico-provider-chat-plain",
+  "version": "0.2.0",
+  "type": "module",
+  "description": "Cortico provider: OpenAI Chat Completions without fabricated reasoning_content (横杠消失)",
+  "license": "MIT",
+  "keywords": [
+    "cortico-provider",
+    "cortico"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "packageManager": "pnpm@11.28.6",
+  "main": "./src/index.ts",
+  "cortico": {
+    "kind": "provider",
+    "api": 6,
+    "displayName": "横杠消失",
+    "locales": {
+      "zh": {
+        "displayName": "横杠消失",
+        "description": "只走 OpenAI Chat Completions 的模型供应商：不伪造横杠推理，支持拉取模型列表与上下文窗口。"
+      },
+      "en": {
+        "displayName": "Dash Gone",
+        "description": "OpenAI Chat Completions provider without fabricated reasoning_content; lists models with context windows."
+      }
+    },
+    "tags": [],
+    "describe": "describe.json"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "CHANGELOG.md",
+    "describe.json",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "cortico": "^0.2.21",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  }
+}

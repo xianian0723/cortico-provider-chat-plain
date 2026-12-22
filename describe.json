@@ -1,0 +1,17 @@
+{
+  "provider": {
+    "protocols": [
+      "openai-chat"
+    ],
+    "auth": [
+      "api-key"
+    ],
+    "local": false,
+    "input": [
+      "text",
+      "image"
+    ],
+    "title": "Dash Gone",
+    "description": "OpenAI Chat Completions without fabricated reasoning_content for tool calls that have none."
+  }
+}
